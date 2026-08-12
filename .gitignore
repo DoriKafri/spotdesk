@@ -1,0 +1,6 @@
+node_modules/
+test-results/
+playwright-report/
+.boomurl-key.json
+*.log
+.DS_Store

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Develeap TLV office — floorplan — SpotDesk</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="index.html"><span class="brand-mark">●</span> SpotDesk</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html#features">Solutions</a></li>
+        <li><a href="demo.html">Booking demo</a></li>
+        <li class="auth-slot"><a class="btn btn-ghost" href="login.html" data-testid="nav-login">Log in</a></li>
+        <li><a class="btn btn-primary" href="demo.html">Book a spot</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container floorplan-page">
+    <h1 data-testid="office-name">Develeap TLV office</h1>
+    <p class="lede">Every desk is booked individually — click a desk to book exactly
+      that desk, or click the meeting room to reserve the whole table. Scroll between
+      days and weeks below; the map shows availability for the selected day.</p>
+
+    <section class="calendar" aria-label="Choose a day">
+      <div class="calendar-bar">
+        <button type="button" class="cal-nav" data-cal="prev-week" data-testid="cal-prev-week" aria-label="Previous week">« Week</button>
+        <button type="button" class="cal-nav" data-cal="prev-day" data-testid="cal-prev-day" aria-label="Previous day">‹</button>
+        <h2 class="cal-current" id="cal-current" data-testid="cal-current" aria-live="polite"></h2>
+        <button type="button" class="cal-nav" data-cal="next-day" data-testid="cal-next-day" aria-label="Next day">›</button>
+        <button type="button" class="cal-nav" data-cal="next-week" data-testid="cal-next-week" aria-label="Next week">Week »</button>
+        <button type="button" class="cal-nav cal-today" data-cal="today" data-testid="cal-today">Today</button>
+      </div>
+      <div class="cal-week" id="cal-week" data-testid="cal-week" role="tablist"></div>
+    </section>
+
+    <div class="plan-wrap">
+      <svg id="floorplan" data-testid="floorplan" xmlns="http://www.w3.org/2000/svg" role="img"
+        aria-label="Interactive floorplan of the Develeap TLV office"></svg>
+    </div>
+
+    <div class="plan-legend" data-testid="plan-legend">
+      <span><span class="legend-swatch swatch-free"></span> Free</span>
+      <span><span class="legend-swatch swatch-partial"></span> Partly booked</span>
+      <span><span class="legend-swatch swatch-busy"></span> Fully booked</span>
+      <span><span class="legend-swatch swatch-common"></span> Common area</span>
+    </div>
+
+    <ul id="room-index" class="room-index" data-testid="room-index"></ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p class="brand"><span class="brand-mark">●</span> SpotDesk</p>
+      <nav aria-label="Footer"><a href="index.html">← Back to homepage</a></nav>
+    </div>
+  </footer>
+
+  <script type="module" src="js/floorplan.js?v=g6"></script>
+  <script type="module" src="js/app.js?v=g6"></script>
+</body>
+</html>

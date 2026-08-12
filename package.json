@@ -1,0 +1,16 @@
+{
+  "name": "spotdesk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "serve": "http-server site -p 4173 -s"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "http-server": "^14.1.1",
+    "vitest": "^3.1.0"
+  }
+}

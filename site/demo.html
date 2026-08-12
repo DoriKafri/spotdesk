@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Live booking demo — SpotDesk</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="index.html"><span class="brand-mark">●</span> SpotDesk</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html#features">Solutions</a></li>
+        <li><a href="floorplan.html">Floorplan</a></li>
+        <li class="auth-slot"><a class="btn btn-ghost" href="login.html" data-testid="nav-login">Log in</a></li>
+        <li><a class="btn btn-primary" href="#book">Book a spot</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container demo-page" id="book">
+    <h1>Book a spot</h1>
+    <p class="lede">Book a room at the <a href="floorplan.html">Develeap TLV office</a> —
+      this demo runs entirely in your browser. Pick a room, a date and a slot, then try
+      booking the same slot twice and watch SpotDesk refuse politely.</p>
+
+    <form id="booking-form" novalidate>
+      <div class="form-grid">
+        <label>Your name
+          <input type="text" id="booker-name" name="name" placeholder="e.g. Dana" required data-testid="input-name" />
+        </label>
+        <label>Date
+          <input type="date" id="booking-date" name="date" required data-testid="input-date" />
+        </label>
+        <label>Spot
+          <select id="room-select" name="roomId" data-testid="select-room"></select>
+        </label>
+      </div>
+
+      <fieldset class="slots-fieldset">
+        <legend>Available slots</legend>
+        <div id="slot-grid" class="slot-grid" data-testid="slot-grid"></div>
+      </fieldset>
+
+      <button type="submit" class="btn btn-primary btn-lg" id="book-btn" data-testid="book-btn" disabled>Book selected slot</button>
+      <p id="form-message" class="form-message" role="status" aria-live="polite" data-testid="form-message"></p>
+    </form>
+
+    <section class="agenda">
+      <h2>Today's agenda</h2>
+      <ul id="agenda-list" data-testid="agenda-list"></ul>
+      <button type="button" class="btn btn-ghost" id="clear-demo" data-testid="clear-demo">Reset demo data</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p class="brand"><span class="brand-mark">●</span> SpotDesk</p>
+      <nav aria-label="Footer"><a href="index.html">← Back to homepage</a></nav>
+    </div>
+  </footer>
+
+  <script type="module" src="js/demo.js?v=g6"></script>
+  <script type="module" src="js/app.js?v=g6"></script>
+</body>
+</html>
