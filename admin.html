@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Floor planner — SpotDesk</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="index.html"><span class="brand-mark">●</span> SpotDesk</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="floorplan.html">Floorplan</a></li>
+        <li><a href="booknow.html">Book now</a></li>
+        <li class="auth-slot"><a class="btn btn-ghost" href="login.html" data-testid="nav-login">Log in</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="admin-toolbar">
+    <div class="container admin-toolbar-inner">
+      <div class="admin-title">
+        <p class="eyebrow">Admin</p>
+        <h1>Floor planner</h1>
+      </div>
+      <div class="admin-toolbar-controls">
+        <label class="admin-office-inline">
+          <span>Office</span>
+          <input type="text" id="admin-office-name" data-testid="admin-office-name" />
+        </label>
+        <span class="admin-saved" id="admin-saved" data-testid="admin-saved" aria-live="polite"></span>
+        <button type="button" class="btn btn-ghost btn-sm" id="admin-reset" data-testid="admin-reset">Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container admin-page">
+    <p class="admin-lead">Click a room to edit it. Drag rooms on the map to rearrange the floor — every change saves automatically and shows up across the site.</p>
+
+    <div class="admin-workspace">
+      <section class="admin-map-pane" aria-label="Floor map">
+        <div class="admin-map-wrap">
+          <svg id="admin-map" data-testid="admin-map" xmlns="http://www.w3.org/2000/svg" role="application" aria-label="Floor map — click a room to edit, drag to reposition"></svg>
+        </div>
+        <div class="admin-map-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="admin-add-room" data-testid="admin-add-room">+ Add room</button>
+          <span class="admin-map-hint">New rooms appear in the centre — drag to place, then set its type &amp; shape.</span>
+        </div>
+        <div class="admin-room-tabs" id="admin-room-tabs" data-testid="admin-room-tabs" role="tablist" aria-label="Rooms"></div>
+      </section>
+
+      <aside class="admin-editor-pane" id="room-editors" data-testid="room-editors" aria-live="polite"></aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p class="brand"><span class="brand-mark">●</span> SpotDesk</p>
+      <nav aria-label="Footer"><a href="floorplan.html">View floorplan →</a></nav>
+    </div>
+  </footer>
+
+  <script type="module" src="js/admin.js?v=g6"></script>
+  <script type="module" src="js/app.js?v=g6"></script>
+</body>
+</html>

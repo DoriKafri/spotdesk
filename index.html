@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SpotDesk — Book meeting rooms, desks &amp; parking in seconds</title>
+  <meta name="description" content="SpotDesk is a simple workplace reservation system for meeting rooms, hot desks and parking spots. Instant QR bookings, zero double-bookings." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="index.html"><span class="brand-mark">●</span> SpotDesk</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="#features">Solutions</a></li>
+        <li><a href="floorplan.html">Floorplan</a></li>
+        <li><a href="admin.html">Admin</a></li>
+        <li class="auth-slot"><a class="btn btn-ghost" href="login.html" data-testid="nav-login">Log in</a></li>
+        <li><a class="btn btn-primary" href="booknow.html" data-testid="cta-trial">Book now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow reveal">Workplace reservation system</p>
+          <h1 class="reveal">One spot for <span class="accent">every spot</span> in your office</h1>
+          <p class="lede reveal">Book meeting rooms, hot desks and parking spaces in seconds —
+            from your phone, your calendar, or a QR code on the door. No training, no
+            double-bookings, no spreadsheet chaos.</p>
+          <div class="cta-row reveal">
+            <a class="btn btn-primary btn-lg" href="booknow.html" data-testid="hero-trial">Book a desk now</a>
+            <a class="btn btn-light btn-lg" href="floorplan.html" data-testid="hero-demo">See the floorplan</a>
+          </div>
+          <p class="hero-note">Free for up to 5 spots · No credit card required</p>
+        </div>
+        <div class="hero-art reveal" aria-hidden="true">
+          <div class="mock-card">
+            <div class="mock-row"><span class="dot dot-green"></span> Aurora Room · free until 14:00</div>
+            <div class="mock-row"><span class="dot dot-red"></span> Baltic Room · busy</div>
+            <div class="mock-row"><span class="dot dot-green"></span> Desk 12 · free all day</div>
+            <div class="mock-row"><span class="dot dot-green"></span> Parking P3 · free</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features container">
+      <h2>Everything your office needs to share space fairly</h2>
+      <div class="feature-grid">
+        <article class="feature" id="instant">
+          <h3>Instant bookings by QR code</h3>
+          <p>Stick a code on the door. Anyone walks up, scans, and the room is theirs —
+            booked in under five seconds, straight from their phone.</p>
+        </article>
+        <article class="feature" id="no-double">
+          <h3>Never double-book again</h3>
+          <p>Real-time availability across every room, desk and parking spot. If a slot
+            is taken, it simply can't be booked twice. Try it in the live demo.</p>
+        </article>
+        <article class="feature" id="hot-desks">
+          <h3>Hot desks on a floorplan</h3>
+          <p>See exactly which desks are free on an interactive map of your office and
+            claim one for the day or the week. <a href="floorplan.html">Explore the
+            Develeap TLV office →</a></p>
+        </article>
+        <article class="feature" id="visitors">
+          <h3>Visitor bookings</h3>
+          <p>Guests can reserve public spots without creating an account — perfect for
+            coworking spaces, clinics and community venues.</p>
+        </article>
+        <article class="feature" id="calendar">
+          <h3>One calendar for everything</h3>
+          <p>A unified agenda of all reservations, synced with Google Workspace and
+            Microsoft 365 so meetings land where people already look.</p>
+        </article>
+        <article class="feature" id="admin">
+          <h3>Admin control without micromanaging</h3>
+          <p>Approval workflows, check-in requirements, usage limits and custom booking
+            rules — set them once and let the system enforce them.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="demo-offer" class="band">
+      <div class="container band-inner">
+        <h2>See it with your own spaces</h2>
+        <p>Twenty minutes, your floorplan, our screen share. We'll set up your rooms live.</p>
+        <a class="btn btn-light btn-lg" href="demo.html">Try the interactive demo instead</a>
+      </div>
+    </section>
+
+    <section id="testimonials" class="testimonials container">
+      <h2>Offices that stopped fighting over rooms</h2>
+      <div class="quote-grid">
+        <blockquote>
+          <p>"We replaced a whiteboard and three arguments a week with QR codes on
+            every door. Nobody has double-booked the boardroom since."</p>
+          <footer>Maya R. · Office manager, 80-person agency</footer>
+        </blockquote>
+        <blockquote>
+          <p>"Our members book desks before they even arrive. Setup took one
+            afternoon, including the floorplan."</p>
+          <footer>Jonas K. · Coworking space founder</footer>
+        </blockquote>
+        <blockquote>
+          <p>"Parking was our biggest source of complaints. Now it's first-come,
+            fairly-booked, and I never hear about it."</p>
+          <footer>Priya S. · Facilities lead, logistics firm</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="band band-final">
+      <div class="container band-inner">
+        <h2>Ready when your office is</h2>
+        <a class="btn btn-light btn-lg" href="demo.html" data-testid="footer-trial">Start your free trial</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand"><span class="brand-mark">●</span> SpotDesk</p>
+        <p>A demonstration project inspired by workplace booking tools. Not affiliated with Whatspot.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#features">Solutions</a>
+        <a href="demo.html">Live demo</a>
+        <a href="login.html">Log in</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js?v=g6"></script>
+</body>
+</html>

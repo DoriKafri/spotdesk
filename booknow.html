@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book now — SpotDesk</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="index.html"><span class="brand-mark">●</span> SpotDesk</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="floorplan.html">Floorplan</a></li>
+        <li><a href="demo.html">Pick a spot</a></li>
+        <li><a href="admin.html">Admin</a></li>
+        <li class="auth-slot"><a class="btn btn-ghost" href="login.html" data-testid="nav-login">Log in</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="booknow-hero">
+    <div class="container booknow-inner">
+      <p class="eyebrow reveal">Book now</p>
+      <h1 class="reveal">Need a desk?<br /><span class="accent">One tap.</span></h1>
+      <p class="lede reveal">We'll grab you the first free seat at the Develeap TLV office for today —
+        booked for the whole day, instantly.</p>
+
+      <div class="booknow-card reveal">
+        <label class="booknow-name-label">Your name
+          <input type="text" id="booknow-name" placeholder="e.g. Dana" data-testid="booknow-name" />
+        </label>
+        <button type="button" class="btn btn-primary btn-xl" id="book-now-btn" data-testid="book-now-btn">
+          Book me a desk
+        </button>
+        <p class="booknow-free" id="booknow-free" data-testid="booknow-free"></p>
+        <p class="booknow-result" id="booknow-result" role="status" aria-live="polite" data-testid="booknow-result"></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p class="brand"><span class="brand-mark">●</span> SpotDesk</p>
+      <nav aria-label="Footer"><a href="index.html">← Back to homepage</a></nav>
+    </div>
+  </footer>
+
+  <script type="module" src="js/booknow.js?v=g6"></script>
+  <script type="module" src="js/app.js?v=g6"></script>
+</body>
+</html>

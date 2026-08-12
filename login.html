@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Log in — SpotDesk</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="index.html"><span class="brand-mark">●</span> SpotDesk</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html#features">Solutions</a></li>
+        <li><a class="btn btn-ghost" href="demo.html">Live demo</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container login-page">
+    <div class="login-card">
+      <h1>Log in</h1>
+      <p class="lede">Demo login — any valid email and a password of at least
+        6 characters will do. Nothing leaves your browser.</p>
+      <form id="login-form" novalidate>
+        <label>Email
+          <input type="email" id="login-email" name="email" placeholder="you@company.com" required data-testid="login-email" />
+        </label>
+        <label>Password
+          <input type="password" id="login-password" name="password" placeholder="••••••" required data-testid="login-password" />
+        </label>
+        <button type="submit" class="btn btn-primary btn-lg" data-testid="login-submit">Log in</button>
+        <p id="login-message" class="form-message" role="alert" data-testid="login-message"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p class="brand"><span class="brand-mark">●</span> SpotDesk</p>
+      <nav aria-label="Footer"><a href="index.html">← Back to homepage</a></nav>
+    </div>
+  </footer>
+
+  <script type="module" src="js/login.js?v=g6"></script>
+  <script type="module" src="js/app.js?v=g6"></script>
+</body>
+</html>
